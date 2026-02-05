@@ -1,127 +1,116 @@
-/* ---------- Global Styling ---------- */
+/* --- Professional Sleep Theme --- */
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --night-blue: #1a1a2e;
+    --dream-purple: #16213e;
+    --accent-blue: #4ecca3;
+    --moon-white: #e94560;
+    --text-silver: #f0f0f0;
 }
 
 body {
-  background: #f3f4ff;  
-  color: #333;
-  line-height: 1.7;
-  padding-bottom: 50px;
+    background-color: var(--night-blue);
+    color: var(--text-silver);
+    line-height: 1.6;
+    overflow-x: hidden;
 }
 
-/* ---------- Header Section ---------- */
+/* --- Header with Floating Effect --- */
 .header {
-  background: url('Sleep Disorders_ Symptoms, Types and Treatment - Gatherrs.jpeg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  text-align: center;
-  width: 211dvh;
- height: 75dvh;
-  padding: 60px 20px;
-  color: whitesmoke;
-  border-radius: 0 0 30px 30px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
-  overflow:hidden;
+    height: 40vh;
+    background: linear-gradient(rgba(26, 26, 46, 0.8), rgba(26, 26, 46, 0.8)),
+                url('https://images.unsplash.com/photo-1511295742364-9119171b1175?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-bottom: 3px solid var(--moon-white);
 }
 
 .header h1 {
-  font-size: 3rem;
-  margin-bottom: 15px;
-  font-weight: 700;
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
 }
 
-.header p {
-  font-size: 1.2rem;
-  opacity: 0.9;
-}
-
-/* ---------- Content Box ---------- */
+/* --- Container & Cards --- */
 .container {
-  max-width: 1000px;
-  background: white;
-  margin: 40px auto;
-  padding: 40px 30px;
-  border-radius: 20px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    max-width: 900px;
+    margin: -50px auto 50px; /* Overlaps with header for modern look */
+    padding: 40px;
+    background: var(--dream-purple);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
 }
 
-/* ---------- Headings ---------- */
 h2 {
-  font-size: 1.8rem;
-  margin: 35px 0 10px;
-  color: #483d8b;
-  display: flex;
-  align-items: center;
-  gap: 8px;
+    color: var(--accent-blue);
+    margin: 40px 0 20px;
+    font-size: 1.8rem;
+    border-left: 5px solid var(--moon-white);
+    padding-left: 15px;
 }
 
-h2::after {
-  content: "";
-  flex-grow: 1;
-  height: 3px;
-  background: #c8c3f9;
-  border-radius: 10px;
-}
-
-/* ---------- Paragraphs ---------- */
-.container p {
-  font-size: 1.1rem;
-  color: #444;
-  margin-bottom: 15px;
-}
-
-/* ---------- Lists ---------- */
+/* --- List Styling --- */
 ul {
-  list-style: none;
-  padding-left: 20px;
-  margin-bottom: 20px;
+    list-style: none;
 }
 
 ul li {
-  font-size: 1.05rem;
-  padding: 8px 0;
-  position: relative;
-  padding-left: 25px;
-  color: #333;
+    background: rgba(255, 255, 255, 0.05);
+    margin-bottom: 10px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    border-left: 0px solid var(--accent-blue);
 }
 
-ul li::before {
-  content: "•";
-  color: #6a5acd;
-  font-size: 1.6rem;
-  position: absolute;
-  left: 0;
-  top: -3px;
+ul li:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(10px);
+    border-left: 5px solid var(--accent-blue);
 }
 
-/* ---------- Sleep Chart ---------- */
+/* --- Sleep Chart Table-like Style --- */
 .sleep-chart {
-  background: #efeefe;
-  padding: 20px;
-  border-radius: 15px;
-  margin-top: 10px;
-  margin-bottom: 20px;
-  border-left: 5px solid #6a5acd;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 15px;
 }
 
 .sleep-chart p {
-  margin: 8px 0;
-  font-size: 1.1rem;
-  color: #333;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
-/* ---------- Footer ---------- */
+/* --- Footer --- */
 .footer {
-  text-align: center;
-  padding: 20px;
-  margin-top: 40px;
-  background: #6a5acd;
-  color: white;
-  font-size: 1rem;
-  border-radius: 20px 20px 0 0;
+    text-align: center;
+    padding: 40px;
+    background: #0f3460;
+    color: white;
+}
+
+/* --- Scroll Animation Classes --- */
+.container > * {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.container > .animate {
+    opacity: 1;
+    transform: translateY(0);
 }

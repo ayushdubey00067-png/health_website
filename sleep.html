@@ -3,86 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sleep Information</title>
-
-   <link rel="stylesheet" href="sleep.css">
-        
+    <title>Sleep & Health | BetterLife</title>
+    <link rel="stylesheet" href="sleep.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
-
 <body>
- 
 
-    <!-- Header Section -->
-    <div class="header">
-     
-        <h1>Sleep & Health</h1>
-        <p>Understanding how sleep affects your body and how to improve it</p>
-    </div>
-
-    <!-- Content Box -->
-    <div class="container">
-
-        <h2>💤 What Is Sleep?</h2>
-        <p>
-            Sleep is a natural state of rest that allows your body and mind to recover.
-            Good sleep improves memory, mood, energy levels, and overall health.
-        </p>
-
-        <h2>⚠️ Health Issues Caused by Lack of Sleep</h2>
-        <ul>
-            <li>Weak immune system</li>
-            <li>Stress, anxiety, and depression</li>
-            <li>High blood pressure</li>
-            <li>Weight gain</li>
-            <li>Poor concentration and memory issues</li>
-            <li>Heart disease and diabetes (long-term)</li>
-            <li>Fatigue and low energy</li>
-        </ul>
-
-        <h2>⏱️ How Much Sleep Do You Need?</h2>
-        <div class="sleep-chart">
-            <p><strong>Newborns (0–3 months):</strong> 14–17 hours</p>
-            <p><strong>Infants (4–11 months):</strong> 12–15 hours</p>
-            <p><strong>Toddlers (1–2 years):</strong> 11–14 hours</p>
-            <p><strong>Children (3–12 years):</strong> 9–12 hours</p>
-            <p><strong>Teenagers (13–18 years):</strong> 8–10 hours</p>
-            <p><strong>Adults (18–60 years):</strong> 7–9 hours</p>
-            <p><strong>Older Adults (60+):</strong> 7–8 hours</p>
+    <header class="header">
+        <div class="header-content">
+            <h1>Sleep & Health</h1>
+            <p>Understanding how sleep affects your body and how to improve it</p>
         </div>
+    </header>
 
-        <h2>😴 Causes of Poor Sleep</h2>
-        <ul>
-            <li>Stress or anxiety</li>
-            <li>Using mobile phones at night</li>
-            <li>Irregular sleep schedule</li>
-            <li>Caffeine late in the day</li>
-            <li>Noise or light in the bedroom</li>
-            <li>Medical conditions (insomnia, sleep apnea)</li>
-        </ul>
+    <main class="container">
 
-        <h2>🌙 Tips to Improve Your Sleep</h2>
-        <ul>
-            <li>Maintain a regular sleep schedule</li>
-            <li>Avoid mobile & screens 1 hour before bed</li>
-            <li>Make your room dark, quiet, and cool</li>
-            <li>Avoid caffeine after evening</li>
-            <li>Exercise regularly (but not before bed)</li>
-            <li>Do relaxing activities like reading or meditation</li>
-            <li>Do not eat heavy meals late at night</li>
-            <li>Keep your bed only for sleeping</li>
-        </ul>
+        <section class="content-block">
+            <h2>💤 What Is Sleep?</h2>
+            <p>
+                Sleep is a natural state of rest that allows your body and mind to recover. 
+                Good sleep improves memory, mood, energy levels, and overall health.
+            </p>
+        </section>
 
-        <h2>💡 Why Good Sleep Is Important</h2>
-        <p>
-            Good sleep improves brain function, emotional well-being, heart health,
-            metabolism, and energy levels. It helps you stay productive and healthy.
-        </p>
+        <section class="content-block">
+            <h2>⚠️ Lack of Sleep Issues</h2>
+            <ul>
+                <li>Weak immune system</li>
+                <li>Stress, anxiety, and depression</li>
+                <li>High blood pressure & Heart risks</li>
+                <li>Poor concentration and memory issues</li>
+                <li>Fatigue and low daily energy</li>
+            </ul>
+        </section>
 
-   
-    <!-- Footer -->
-    <div class="footer">
-        <p>Made with ❤️ for better health</p>
-    </div>
+        <section class="content-block">
+            <h2>⏱️ Recommended Sleep</h2>
+            <div class="sleep-chart">
+                <div class="chart-item"><strong>Teenagers:</strong> 8–10 hours</div>
+                <div class="chart-item"><strong>Adults:</strong> 7–9 hours</div>
+                <div class="chart-item"><strong>Older Adults:</strong> 7–8 hours</div>
+                <div class="chart-item"><strong>Infants:</strong> 12–15 hours</div>
+            </div>
+        </section>
 
+        <section class="content-block">
+            <h2>🌙 Tips to Improve Sleep</h2>
+            <ul>
+                <li>Maintain a regular sleep schedule</li>
+                <li>No screens 1 hour before bed</li>
+                <li>Make your room dark, quiet, and cool</li>
+                <li>Avoid caffeine after evening</li>
+                <li>Practice meditation or reading</li>
+            </ul>
+        </section>
+
+        <section class="content-block">
+            <h2>💡 Why It Matters</h2>
+            <p>
+                Good sleep improves brain function, emotional well-being, heart health, 
+                and metabolism. It is the foundation of a productive life.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Made with ❤️ for better health © 2025</p>
+    </footer>
+
+    <script>
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    // Stop observing once animated for performance
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Select all sections to animate
+        document.querySelectorAll('.content-block').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
 </body>
 </html>
