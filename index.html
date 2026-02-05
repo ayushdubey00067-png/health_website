@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthyLife</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Header -->
+  <header>
+    <h1>HealthyLife</h1>
+    <nav>
+      
+
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#explore">Explore</a>
+      <a href="#bmi">BMI Calculator</a>
+      <a href="#contact">Contact</a>
+      <a href="#Symptom">Symptom Checker</a>
+      
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <h2>Live Healthy, Live Happy</h2>
+    <p>Your journey towards a better lifestyle starts here.</p>
+    <button onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">Get Started</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about-container">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Healthy Lifestyle">
+      <p>
+        At <b>HealthyLife</b>, we believe in empowering people with the right knowledge and tools 
+        to live a balanced and healthy lifestyle. From diet tips to interactive calculators, 
+        we help you take small steps toward a healthier future.
+      </p>
+    </div>
+  </section>
+
+  <!-- Explore Section -->
+  <section id="explore">
+    <h2>Explore By</h2>
+    <div class="explore-container">
+      <div class="explore-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/706/706164.png" alt="Nutrition">
+       <a href="nutrition.html" class="no-underline">Nutrition</a>
+
+      </div>
+      <div class="explore-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2762/2762447.png" alt="Sleep">
+         <a href="sleep.html" class="no-underline">Sleep</a>
+      </div>
+      <div class="explore-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4333/4333609.png" alt="Mental Health">
+        <p>Mental Health</p>
+      </div>
+      <div class="explore-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2964/2964514.png" alt="Fitness">
+        <p>Fitness</p>
+      </div>
+      <div class="explore-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3081/3081840.png" alt="Product Reviews">
+        <p>Product Reviews</p>
+      </div>
+    </div>
+  </section>
+ 
+    
+  <!-- BMI Calculator -->
+  <section id="bmi">
+    <h2>BMI Calculator</h2>
+    <div class="bmi-calculator">
+      <input type="number" id="weight" placeholder="Enter weight (kg)">
+      <input type="number" id="height" placeholder="Enter height (cm)">
+      <button onclick="calculateBMI()">Calculate BMI</button>
+      <p class="result" id="result"></p>
+    </div>
+  </section>
+  <!-- Symptom Checker -->
+   <section id="Symptom">
+  <h2>Symptom Checker</h2>
+  <div class="Symptom_Checker">
+  
+<input type="checkbox" id="fever"> Fever<br>
+<input type="checkbox" id="cough"> Cough<br>
+<input type="checkbox" id="headache"> Headache<br>
+<button onclick="checkSymptoms()">Check</button>
+<p id="advice"></p>
+</div>
+</section>
+  <!-- Footer -->
+  <footer id="contact">
+    <p>&copy; 2025 HealthyLife | Designed with ❤️ for better living</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

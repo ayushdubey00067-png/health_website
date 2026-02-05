@@ -1,0 +1,334 @@
+/* -------- Global Styles -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f7f9fc;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+header {
+  background: linear-gradient(135deg, #56ccf2, #2f80ed);
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+   animation: fadeIn 2s ease-in;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffeb3b;
+}
+
+/* -------- Hero Section -------- */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background: url('https://images.unsplash.com/photo-1576678927484-cc9079570886?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80') no-repeat center/cover;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+   animation: fadeIn 3s ease-in;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  animation: fadeIn 3s ease-in;
+}
+
+.hero button {
+  background: #ffeb3b;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.7s;
+}
+
+.hero button:hover {
+  background: #f9a825;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* -------- Sections -------- */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2f80ed;
+  position: relative;
+  display: inline-block;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(90deg, #2f80ed, #56ccf2);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* -------- About Section -------- */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.about-container img {
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease-in-out;
+}
+
+.about-container img:hover {
+  transform: scale(1.05);
+}
+
+.about-container p {
+  flex: 1;
+  font-size: 1.15rem;
+  line-height: 1.9;
+  text-align: left;
+  padding: 20px;
+  background: linear-gradient(135deg, #ffffff, #f0f9ff);
+  border-left: 5px solid #2f80ed;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.about-container p:hover {
+  background: linear-gradient(135deg, #f0f9ff, #e6f7ff);
+  transform: translateY(-3px);
+}
+
+/* -------- Explore Section -------- */
+.explore-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.explore-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 140px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.explore-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.explore-card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 12px;
+}
+
+.explore-card p {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2f80ed;
+}
+
+/* -------- BMI Calculator -------- */
+.bmi-calculator {
+  max-width: 400px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.bmi-calculator input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.bmi-calculator button {
+  background: #2f80ed;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.bmi-calculator button:hover {
+  background: #1c5db6;
+}
+
+.result {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+
+footer {
+  background: #2f80ed;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+  
+#Symptom {
+    padding: 50px 0;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    background: #f4f8fc;
+}
+
+
+#Symptom h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1877f2;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+
+#Symptom h2::after {
+    content: "";
+    width: 140px;
+    height: 4px;
+    background: linear-gradient(90deg, #1877f2, #00c6ff);
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 10px;
+}
+
+/* MAIN BOX — SOLID COLOR (NO WHITE) */
+.Symptom_Checker {
+    width: 450px;
+    margin: 35px auto;
+    padding: 35px 25px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #1fa8e8, #007bff);
+    color: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.Symptom_Checker:hover {
+    transform: translateY(-5px);
+}
+
+
+.Symptom_Checker label {
+    display: block;
+    margin: 12px 0;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Symptom_Checker label:hover {
+    transform: translateX(5px);
+}
+
+
+.Symptom_Checker input[type="checkbox"] {
+    transform: scale(1.3);
+    accent-color: #ffffff; /* white checkbox */
+    margin-right: 10px;
+}
+
+
+.Symptom_Checker button {
+    background: linear-gradient(90deg, #005eff, #00c6ff);
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 10px;
+    margin-top: 18px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0, 162, 255, 0.5);
+    transition: 0.3s ease-in-out;
+}
+
+.Symptom_Checker button:hover {
+    transform: translateY(-3px);
+}
+
+
+#advice {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #002e4d;
+    font-weight: 600;
+}
+.no-underline {
+    text-decoration: none;
+    color: inherit; 
+}
+.no-underline:hover {
+    color: #1877f2;
+}
